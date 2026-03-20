@@ -1,0 +1,9 @@
+Step number,Steps performed,Expected result
+1,User entered 'Testing firstname' into input field 'First Name',The First Name field should contain 'Testing firstname'
+2,User entered 'Testing last name' into input field 'Last Name',The Last Name field should contain 'Testing last name'
+3,User entered 'sdfdsfs@gmail.com' into email field 'email@example.com',The email@example.com field should contain 'sdfdsfs@gmail.com'
+4,User entered '9632587412' into phone number field 'enter your number',The enter your number field should contain '9632587412'
+5,User selected 'Student' from dropdown 'Occupation',The Occupation should be set to 'Student'
+6,User selected 'Male' radio button,The Male should be selected as 'Male'
+7,User entered 'gdfgfg' into password field 'Passsword',The Passsword field should be accepted
+8,User entered 'dfgdgd' into password field 'Confirm Password',The Confirm Password field should be accepted
