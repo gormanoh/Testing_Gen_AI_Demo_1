@@ -1,0 +1,11 @@
+Step number,Steps performed,Expected result
+1,User clicked element 'DIV',The action should be completed successfully
+2,User navigated to 'Let's Shop',The user should be redirected to Let's Shop
+3,User entered 'test098' into input field 'First Name',The First Name field should contain 'test098'
+4,User entered 'sfdsfs' into input field 'Last Name',The Last Name field should contain 'sfdsfs'
+5,User entered 'sdfsdfs@gmail.com' into email field 'email@example.com',The email@example.com field should contain 'sdfsdfs@gmail.com'
+6,User entered '96325871233' into phone number field 'enter your number',The enter your number field should contain '96325871233'
+7,User selected 'Doctor' from dropdown 'Occupation',The Occupation should be set to 'Doctor'
+8,User selected 'Male' radio button,The Male should be selected as 'Male'
+9,User entered 'sdfsf' into password field 'Passsword',The Passsword field should be populated with 'sdfsf'
+10,User entered 'sfsdf' into password field 'Confirm Password',The Confirm Password field should be populated with 'sfsdf'
