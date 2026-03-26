@@ -1,0 +1,50 @@
+=================================================================
+BUG REPORT: Phone Number Greater Than 10 Digits
+=================================================================
+
+SUMMARY:
+The application incorrectly accepts phone numbers greater than 10 digits, violating expected input validation.
+
+SEVERITY: High
+PRIORITY: P1
+
+ENVIRONMENT:
+- Browser: Web Browser (latest version)
+- Test Date: 3/26/2026
+- Test Case: Testuser002
+
+STEPS TO REPRODUCE:
+1. User clicked on the element "DIV" to access the form (N/A).
+2. User navigated to the "Let's Shop" section of the application (N/A).
+3. User entered "test098" into the input field labeled "First Name" (N/A).
+4. User entered "sfdsfs" into the input field labeled "Last Name" (N/A).
+5. User entered "sdfsdfs@gmail.com" into the input field labeled "email@example.com" (N/A).
+6. User entered "96325871233" into the input field labeled "enter your number" (N/A).
+7. User selected "Doctor" from the dropdown labeled "Occupation" (N/A).
+8. User selected the "Male" radio button (N/A).
+9. User entered "sdfsf" into the input field labeled "Password" (N/A).
+10. User entered "sfsdf" into the input field labeled "Confirm Password" (N/A).
+
+EXPECTED RESULT:
+The application should restrict the phone number input to a maximum of 10 digits and display an error message if the user attempts to enter more than 10 digits.
+
+ACTUAL RESULT:
+The application accepts phone numbers longer than 10 digits without any validation errors.
+
+IMPACT:
+This bug can lead to incorrect data being stored in the system, potentially causing issues with user communication and data integrity. It may also result in user frustration and decreased trust in the application's reliability.
+
+ADDITIONAL OBSERVATIONS:
+No specific patterns were observed, but the issue appears to be related to input validation on the phone number field. There are currently no workarounds available, as the field allows any number of digits.
+
+ATTACHMENTS:
+- Screenshots: Available in Testuser002_Evidence.doc
+- Test Log: Testuser002_Step_Log.csv
+
+SUGGESTED NEXT STEPS:
+Developers should implement input validation on the phone number field to restrict input to a maximum of 10 digits. Additionally, an error message should be displayed to inform users when they exceed this limit.
+
+=================================================================
+Reported by: QA Automation
+Date: 3/26/2026, 9:56:32 AM
+=================================================================
